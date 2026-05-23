@@ -1,0 +1,16 @@
+{
+    "business": "Bloom Aesthetics Clinic",
+    "hours": "Mon-Sat 9am-7pm",
+    "services": {
+        "Botox": "from £200",
+        "Fillers": "from £250",
+        "Consultation": "free"
+    },
+    "booking": "Via WhatsApp or website",
+    "escalation_rules": [
+        "complaint",
+        "medical question",
+        "pricing negotiation",
+        "angry customer"
+    ]
+}

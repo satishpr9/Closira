@@ -1,0 +1,13 @@
+--- Conversation Summary ---
+
+Customer Intent:
+General enquiry about clinic services
+
+Lead Details:
+{'business_type': 'Clinic', 'team_size': '5', 'current_tools': 'None'}
+
+Escalation:
+No
+
+Next Action:
+Send booking link

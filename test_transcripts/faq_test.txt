@@ -1,0 +1,10 @@
+Customer: Hello, what are your opening hours?
+AI: Hello. Our hours of operation at Bloom Aesthetics Clinic are Monday to Saturday, 9am-7pm.
+
+Customer: How much does Botox cost?
+AI: Botox treatments at Bloom Aesthetics Clinic start from £200.
+
+Customer: Do you offer free consultations?
+AI: Yes, consultations at Bloom Aesthetics Clinic are free.
+
+Customer: exit

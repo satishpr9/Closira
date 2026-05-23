@@ -1,0 +1,4 @@
+--- Lead Qualification ---
+Business Type: Clinic
+Team Size: 5
+Current Tools: None

@@ -1,0 +1,4 @@
+Customer: I want a refund, this was bad service.
+AI: I’m escalating this conversation to a human support agent.
+
+Customer: exit

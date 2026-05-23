@@ -1,0 +1,7 @@
+Customer: Do you do laser hair removal?
+AI: I will escalate this to a human agent.
+
+Customer: Is there parking available at the clinic?
+AI: I will escalate this to a human agent.
+
+Customer: exit
